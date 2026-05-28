@@ -3,6 +3,7 @@ public class ConversorMetros {
     public ConversorMetros(double longitudMetro){
         this.longitudMetro=longitudMetro;
     }
+    public void setLongitudMetro(double longitudMetro){this.longitudMetro=longitudMetro;}
     //Método 1
     private double aCentimetros(){
         final double CENTIMETROS = 100;
@@ -15,9 +16,8 @@ public class ConversorMetros {
     }
     //Método 3
     private double aPulgadas(){
-        final double CENTIMETROS = 100;
-        final double PULGADA = 39.37;
-        return (longitudMetro*CENTIMETROS)/PULGADA;
+        final double PULGADAS = 39.3701;
+        return longitudMetro * PULGADAS;
     }
     //Método 4
     private double aPies(){
@@ -29,7 +29,6 @@ public class ConversorMetros {
         final double YARDAS = 1.09361;
         return longitudMetro*YARDAS;
     }
-
     public void imprimirConversiones(){
         System.out.println("CONVERSIONES DE METROS \n");
         System.out.println("La unidad a convertir: " + longitudMetro + " metros");
